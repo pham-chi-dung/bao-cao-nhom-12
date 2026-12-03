@@ -1,13 +1,14 @@
 # nhóm 12
-Phạm Thế Anh
+Phạm Thế Anh - 24810310424
 
-Phạm Chí Dũng
+Phạm Chí Dũng - 24810310433
 
-Nguyễn Trung Dũng
+Nguyễn Trung Dũng - 24810310634
 
 # XÂY DỰNG PHẦN MỀM QUẢN LÝ SÂN BÓNG
 
 1. Tổng quan
+
 Ứng dụng desktop QuanLySanBong được xây dựng bằng C# WinForms (.NET), sử dụng In-Memory Database (dữ liệu mẫu nạp sẵn trong bộ nhớ) giúp cài đặt và chạy thử trực tiếp trên Visual Studio mà không cần cấu hình SQL Server. Hệ thống hỗ trợ theo dõi trạng thái sân theo thời gian thực, đặt sân – thanh toán hóa đơn, quản lý danh mục sân và thống kê doanh thu.
 
 2. Cấu trúc mã nguồn
