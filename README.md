@@ -33,4 +33,5 @@ Quản lý danh mục sân: Mở Quản lý Sân (CRUD) để thêm mới, chỉ
 Báo cáo & Đồng bộ (Async): Mở Báo cáo & Đồng bộ (Async) để chạy thống kê doanh thu. Tác vụ áp dụng kỹ thuật bất đồng bộ (async/await) giúp giao diện không bị treo trong quá trình xử lý.
 
 4. Hướng phát triển
+
 Hệ thống có thể dễ dàng mở rộng bằng cách bổ sung tầng kết nối cơ sở dữ liệu (SQL Server/SQLite) để lưu trữ lâu dài, thêm màn hình đăng nhập phân quyền (Quản trị viên / Nhân viên) và hỗ trợ xuất hóa đơn ra định dạng PDF/Excel.
